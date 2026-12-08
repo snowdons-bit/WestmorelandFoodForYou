@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Westmoreland Food For You | Help Out</title>
+
+    <!-- Adobe Fonts -->
+    <link rel="stylesheet" href="https://use.typekit.net/wzs2ucd.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+   <!-- HEADER -->
+<!-- HEADER -->
+<header class="site-header page-container">
+
+    <!-- HAMBURGER NAVIGATION -->
+    <details class="site-menu">
+
+        <summary class="menu-placeholder">
+            ☰
+        </summary>
+
+        <nav class="menu-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="assistance.html">Assistance</a>
+
+            <a href="programs.html">Programs</a>
+
+            <a href="help-out.html">Help Out</a>
+
+        </nav>
+
+    </details>
+
+
+    <!-- TOP RIGHT LOGO -->
+    <a href="index.html">
+        <img src="images/logo.png"
+             alt="Westmoreland Food For You logo"
+             class="logo">
+    </a>
+
+</header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="page-container help-page">
+
+        <!-- HERO BANNER -->
+        <section class="help-hero">
+
+            <img src="images/helpout-hero.jpeg"
+                 alt="Food items available for donation"
+                 class="help-hero-image">
+
+            <div class="help-hero-title">
+                <h1>Want to Help Out?</h1>
+            </div>
+
+        </section>
+
+
+        <!-- HELP INFORMATION -->
+        <section class="help-content">
+
+            <!-- LEFT COLUMN -->
+            <div class="help-introduction">
+
+                <h2>How You Can Make a Difference</h2>
+
+                <p>
+                    A little kindness can go a long way! There are
+                    many ways to support Westmoreland Food For You,
+                    whether through food donations, volunteering,
+                    or spreading the word. Every contribution helps
+                    us continue supporting individuals and families
+                    in our community. Together, we can make a
+                    difference!
+                </p>
+
+            </div>
+
+
+           <!-- DONATION LISTS -->
+    <div class="donation-lists">
+
+        <div class="donation-category">
+            <h3>Nonperishable Food Items</h3>
+
+                    <ul>
+                        <li>Canned vegetables and fruits</li>
+                        <li>Canned beans and soups</li>
+                        <li>Peanut butter and jelly</li>
+                        <li>Pasta, rice, and macaroni</li>
+                        <li>Breakfast cereal and oatmeal</li>
+                        <li>Canned tuna and chicken</li>
+                        <li>Pasta sauce and canned tomatoes</li>
+                        <li>Boxed meals and instant potatoes</li>
+                        <li>Crackers and granola bars</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="donation-category">
+
+                    <h3>Personal Care & Household Essentials</h3>
+
+                    <ul>
+                        <li>Toothpaste and toothbrushes</li>
+                        <li>Shampoo and conditioner</li>
+                        <li>Bar soap and body wash</li>
+                        <li>Deodorant</li>
+                        <li>Toilet paper and paper towels</li>
+                        <li>Laundry detergent and dish soap</li>
+                        <li>Diapers and baby wipes</li>
+                        <li>Feminine hygiene products</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM MESSAGE -->
+        <section class="help-bottom">
+
+           <div class="help-summary">
+
+    <p>
+        Together, we can help provide food and support to
+        individuals and families in need. Interested in giving
+        back? Donate your time by becoming a volunteer!
+        Simply fill out the form below to get started.
+        Every helping hand matters!
+    </p>
+
+</div>
+
+        
+
+        </section>
+
+
+       
+<!-- Volunteer Form Button -->
+<button id="openVolunteerForm" class="volunteer-button">
+    Fill Out the Volunteer Form
+</button>
+
+<!-- Volunteer Form Popup -->
+<dialog id="volunteerModal" class="volunteer-modal">
+
+    <button type="button" id="closeVolunteerForm" class="close-button">
+        &times;
+    </button>
+
+    <h2>Volunteer With Us!</h2>
+
+    <p>Interested in helping your community? We would love to hear from you!</p>
+
+    <form action="YOUR_FORM_ENDPOINT" method="POST">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="about">Tell Us a Little About Yourself</label>
+        <textarea id="about" name="about" required></textarea>
+
+        <button type="submit" class="submit-button">
+            Submit
+        </button>
+
+    </form>
+
+</dialog>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <p>Westmoreland Food For You</p>
+        <p>Helping our community any way we can.</p>
+        <p>© 2026 SpottedBerryStudios</p>
+
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

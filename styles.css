@@ -1,0 +1,1317 @@
+/* =========================
+   BRAND COLORS
+========================= */
+
+:root {
+    --lavender: #DABBF7;
+    --light-green: #DDF7BC;
+    --pale-yellow: #F7F1BC;
+    --deep-purple: #5D4178;
+    --olive-green: #5F7841;
+    --muted-olive: #787241;
+}
+
+
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--light-green);
+    color: var(--deep-purple);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================
+   PAGE WIDTH
+========================= */
+
+.page-container {
+    width: 92%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   HEADER / NAVIGATION
+========================= */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    min-height: 75px;
+    margin-bottom: 0;
+}
+
+/* Hamburger menu */
+
+.menu-placeholder {
+    font-size: 42px;
+    line-height: 1;
+    color: var(--olive-green);
+    cursor: pointer;
+}
+
+/* Top right logo */
+
+.logo {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   HERO BANNER
+========================= */
+
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: clamp(190px, 22vw, 260px);
+    margin: 8px auto 5px;
+    overflow: hidden;
+    border: 4px solid var(--lavender);
+}
+
+/* Food background */
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Center logo background and dashed border */
+
+.hero-logo-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 65%;
+    max-width: 750px;
+
+    padding: 5px 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(221, 247, 188, 0.70);
+    border: 3px dashed var(--deep-purple);
+
+    z-index: 2;
+}
+
+/* Centered illustrated logo */
+
+.hero-logo-overlay img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+
+/* =========================
+   WELCOME SECTION
+========================= */
+
+.home-introduction {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 25px;
+
+    margin-top: 0;
+    padding: 8px 25px 10px;
+}
+
+/* Welcome text */
+
+.welcome-text {
+    max-width: 650px;
+}
+
+/* Welcome heading */
+
+.welcome-text h2 {
+    font-family: "p22-1722-pro", serif;
+    color: var(--deep-purple);
+    font-size: 30px;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Welcome paragraph */
+
+.welcome-text p {
+    font-family: "p22-1722-pro", serif;
+    color: var(--olive-green);
+    font-size: 19px;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+
+/* =========================
+   MASCOT
+========================= */
+
+.mascot-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.mascot-container .illustration {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+    object-fit: contain;
+    margin: 20px auto;
+}
+
+
+
+
+
+/* =========================
+   MISSION STATEMENT
+========================= */
+
+.mission-statement {
+    margin: 5px 20px;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+.mission-statement p {
+    font-family: "aunt-mildred-mvb", serif;
+    color: var(--deep-purple);
+    font-size: 19px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    text-align: center;
+    margin-top: 15px;
+    padding: 15px;
+    color: var(--muted-olive);
+}
+
+
+/* =========================
+   MOBILE LAYOUT
+========================= */
+
+@media screen and (max-width: 700px) {
+
+    .page-container {
+        width: 94%;
+    }
+
+    .site-header {
+        min-height: 65px;
+    }
+
+    .menu-placeholder {
+        font-size: 34px;
+    }
+
+    .logo {
+        width: 125px;
+    }
+
+    .hero-banner {
+        height: 180px;
+    }
+
+    .hero-logo-overlay {
+        width: 75%;
+        padding: 6px;
+    }
+
+    .home-introduction {
+        grid-template-columns: 1fr;
+        padding: 10px 15px;
+        gap: 10px;
+    }
+
+    .welcome-text h2 {
+        font-size: 26px;
+    }
+
+    .illustration {
+        max-width: 320px;
+    }
+
+    .mission-statement {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .mission-statement p {
+        font-size: 15px;
+    }
+}
+
+
+
+/* =========================
+   ASSISTANCE PAGE
+========================= */
+
+/* MAIN PAGE HEADING */
+
+.page-heading {
+    font-family: "p22-1722-pro", serif;
+    color: var(--deep-purple);
+    text-align: center;
+    font-size: 34px;
+    margin: 12px 0 18px;
+}
+
+
+/* TWO COLUMN LAYOUT */
+
+.assistance-layout {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    align-items: start;
+    gap: 0;
+    padding: 5px 15px 20px;
+}
+
+
+/* LEFT COLUMN: ELIGIBILITY */
+
+.eligibility-section {
+    padding: 0 25px 0 5px;
+    border-right: 4px dashed var(--lavender);
+}
+
+.eligibility-section h2 {
+    font-family: "p22-1722-pro", serif;
+    color: var(--muted-olive);
+    font-size: 22px;
+    line-height: 1.45;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.eligibility-section ul {
+    font-family: "p22-1722-pro", serif;
+    color: var(--deep-purple);
+    font-size: 19px;
+    line-height: 1.4;
+    padding-left: 22px;
+    margin-top: 5px;
+}
+
+.eligibility-section li {
+    margin-bottom: 5px;
+}
+
+
+/* RIGHT COLUMN: FOOD BANK INFORMATION */
+
+.food-offer-section {
+    padding-left: 22px;
+}
+
+.food-offer-section > p {
+    font-family: "p22-1722-pro", serif;
+    color: var(--muted-olive);
+    font-size: 21px;
+    line-height: 1.45;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+
+/* PANTRY LOCATION GRAPHICS */
+
+.pantry-locations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.location-card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.location-card img {
+    display: block;
+    width: 90%;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+/* MISSION INTRO PARAGRAPH */
+
+.mission-intro {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 25px 0 15px;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.mission-intro p {
+    font-family: "p22-1722-pro", serif;
+    color: var(--muted-olive);
+    font-size: 21px;
+    line-height: 1.45;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* BOTTOM ASSISTANCE MESSAGE */
+
+.assistance-message {
+    grid-column: 1 / -1;
+    width: 100%;
+    text-align: center;
+    margin-top: 12px;
+    padding: 0 15px;
+}
+
+.assistance-message p {
+    font-family: "aunt-mildred-mvb", serif;
+    color: var(--deep-purple);
+    font-size: 17px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+
+/* =========================
+   MOBILE ASSISTANCE PAGE
+========================= */
+
+@media screen and (max-width: 700px) {
+
+    .page-heading {
+        font-size: 27px;
+        margin: 15px 0;
+    }
+
+    .assistance-layout {
+        grid-template-columns: 1fr;
+        padding: 5px 10px;
+    }
+
+    .eligibility-section {
+        border-right: none;
+        border-bottom: 4px dashed var(--lavender);
+        padding: 0 5px 15px;
+    }
+
+    .food-offer-section {
+        padding: 15px 5px;
+    }
+
+    .eligibility-section h2 {
+        font-size: 20px;
+    }
+
+    .eligibility-section ul {
+        font-size: 17px;
+    }
+
+    .food-offer-section > p {
+        font-size: 17px;
+    }
+
+    .pantry-locations {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .location-card img {
+        max-width: 450px;
+    }
+
+    .assistance-message p {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================
+   HAMBURGER NAVIGATION
+========================= */
+
+.site-menu {
+    position: relative;
+    z-index: 100;
+}
+
+/* HAMBURGER ICON */
+
+.menu-placeholder {
+    font-size: 42px;
+    color: var(--olive-green);
+    cursor: pointer;
+    list-style: none;
+    line-height: 1;
+}
+
+/* REMOVE DEFAULT ARROW */
+
+.menu-placeholder::-webkit-details-marker {
+    display: none;
+}
+
+.menu-placeholder::marker {
+    display: none;
+}
+
+/* DROPDOWN MENU */
+
+.menu-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 210px;
+    background-color: var(--light-green);
+    border: 3px solid var(--lavender);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* MENU LINKS */
+
+.menu-links a {
+    display: block;
+    padding: 12px 15px;
+    color: var(--deep-purple);
+    font-family: "p22-1722-pro", serif;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.menu-links a:hover {
+    background-color: var(--lavender);
+    color: var(--pale-yellow);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* =========================
+   HELP OUT PAGE
+========================= */
+
+.help-hero {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    margin: 15px auto 30px;
+    overflow: hidden;
+    border: 4px solid var(--lavender);
+}
+
+.help-hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.help-hero-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.help-hero-title h1 {
+    font-family: "aunt-mildred-mvb", serif;
+    font-size: 42px;
+    color: var(--deep-purple);
+    background-color: rgba(247, 241, 188, 0.8);
+    border: 3px dashed var(--lavender);
+    padding: 15px 45px;
+    text-align: center;
+}
+
+/* HELP CONTENT */
+
+.help-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.6fr;
+    gap: 35px;
+    padding: 10px 20px;
+    align-items: start;
+}
+
+.help-introduction h2,
+.donation-list h2 {
+    font-family: "p22-1722-pro", serif;
+    color: var(--deep-purple);
+    font-size: 25px;
+}
+
+.help-introduction p {
+    font-family: "p22-1722-pro", serif;
+    color: var(--olive-green);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.donation-lists {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.donation-list h3 {
+    font-family: "p22-1722-pro", serif;
+    color: var(--olive-green);
+    font-size: 18px;
+}
+
+.donation-list ul {
+    color: var(--deep-purple);
+    font-family: "p22-1722-pro", serif;
+    font-size: 14px;
+    line-height: 1.7;
+    padding-left: 20px;
+}
+
+/* BOTTOM MESSAGE */
+
+.help-bottom {
+    text-align: center;
+    padding: 15px 25px;
+    margin: 10px 0;
+}
+
+.help-bottom p {
+    color: var(--deep-purple);
+    font-family: "aunt-mildred-mvb", serif;
+    font-size: 17px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+/* BUTTON */
+
+.help-button {
+    display: inline-block;
+    background-color: var(--pale-yellow);
+    color: var(--muted-olive);
+    border: 1px solid var(--lavender);
+    border-radius: 25px;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-family: "aunt-mildred-mvb", serif;
+    margin-top: 10px;
+}
+
+.help-button:hover {
+    background-color: var(--lavender);
+    color: var(--pale-yellow);
+}
+
+/* VOLUNTEER FORM */
+
+.volunteer-section {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.volunteer-section h2 {
+    color: var(--deep-purple);
+}
+
+.volunteer-section p {
+    color: var(--olive-green);
+}
+
+.volunteer-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+
+.volunteer-form input,
+.volunteer-form textarea {
+    padding: 10px;
+    border: 2px solid var(--lavender);
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* VOLUNTEER FORM SUBMIT BUTTON */
+#volunteerModal .submit-button {
+    display: inline-block;
+    background-color: var(--lavender);
+    color: var(--deep-purple);
+    border: 1px solid var(--lavender);
+    padding: 12px;
+    border-radius: 20px;
+    font-family: "aunt-mildred-mvb", serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* VOLUNTEER FORM BUTTON HOVER */
+#volunteerModal .submit-button:hover {
+    background-color: var(--deep-purple) !important;
+    color: #F7F1BC !important;
+    font-family: "aunt-mildred-mvb", serif;
+}
+
+
+
+/* HELP OUT MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    .help-content {
+        grid-template-columns: 1fr;
+    }
+
+    .donation-lists {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .help-hero {
+        height: 160px;
+    }
+
+    .help-hero-title h1 {
+        font-size: 25px;
+        padding: 10px 20px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .donation-lists {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================
+   PROGRAMS PAGE
+========================= */
+
+.programs-hero {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    margin: 15px auto 35px;
+    overflow: hidden;
+    border: 4px solid var(--lavender);
+}
+
+.programs-hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.programs-hero-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.programs-hero-title h1 {
+    font-family: "aunt-mildred-mvb", serif;
+    font-size: 36px;
+    font-style: italic;
+    color: var(--deep-purple);
+    background-color: rgba(247, 241, 188, 0.8);
+    border: 3px dashed var(--lavender);
+    padding: 15px 45px;
+    text-align: center;
+}
+
+/* PROGRAM ICONS */
+
+.program-icons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    align-items: start;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.program-item img {
+    width: 130px;
+    height: 115px;
+    object-fit: contain;
+    margin: auto;
+}
+
+
+.program-item h3 {
+    font-family: "aunt-mildred-mvb", serif;
+    font-size: 23px;
+    color: var(--olive-green);
+    font-weight: normal;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+
+/* PROGRAM DESCRIPTION */
+
+.program-description {
+    text-align: center;
+    padding: 20px 45px;
+    margin: 10px auto;
+}
+
+.program-description p {
+    font-family: "aunt-mildred-mvb", serif;
+    color: var(--deep-purple);
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+
+/* PROGRAM BUTTON */
+
+.program-button {
+    display: inline-block;
+    background-color: var(--pale-yellow);
+    color: var(--muted-olive);
+    border: 1px solid var(--lavender);
+    border-radius: 25px;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-family: "aunt-mildred-mvb", serif;
+    margin-top: 15px;
+}
+
+.program-button:hover {
+    background-color: var(--lavender);
+    color: var(--pale-yellow);
+}
+
+/* PROGRAM DETAILS */
+
+.program-details {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.program-details h2 {
+    color: var(--deep-purple);
+}
+
+.program-details p {
+    color: var(--olive-green);
+    font-family: "p22-1722-pro", serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Programs Description Paragraph */
+.program-description {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/* PROGRAMS MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    .program-icons {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .program-item img {
+        width: 100px;
+        height: 90px;
+    }
+
+    .programs-hero {
+        height: 170px;
+    }
+
+    .programs-hero-title h1 {
+        font-size: 25px;
+        padding: 10px 20px;
+    }
+
+    .program-description {
+        padding: 15px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .program-icons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* CONSISTENT HEADER ON ALL PAGES */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 92%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 15px 0;
+    min-height: 100px;
+}
+
+.menu-placeholder {
+    display: block;
+    font-size: 42px;
+    color: #5F7841;
+    cursor: pointer;
+}
+
+.logo {
+    display: block;
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* HERO TITLE OVERLAY */
+
+.hero-title-overlay {
+    background-color: rgba(221, 247, 188, 0.85);
+    border: 3px dashed #DABBF7;
+    padding: 20px 35px;
+    text-align: center;
+}
+
+.hero-title-overlay h1 {
+    color: #5D4178;
+    margin: 0;
+}
+
+/* HELP OUT MAIN CONTENT */
+
+.help-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.6fr;
+    gap: 40px;
+    align-items: start;
+    padding: 25px 35px;
+}
+
+/* INTRODUCTION */
+
+.help-introduction h2 {
+    font-size: 25px;
+    color: #5D4178;
+    margin-top: 0;
+}
+
+.help-introduction p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #5F7841;
+}
+
+/* TWO DONATION COLUMNS */
+
+.donation-lists {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+}
+
+/* DONATION HEADINGS */
+
+.donation-category h3 {
+    font-family: "P22 1722 Pro", serif;
+    font-size: 21px;
+    color: #5F7841;
+    margin-bottom: 15px;
+}
+
+/* DONATION LIST TEXT */
+
+.donation-category ul {
+    padding-left: 22px;
+}
+.donation-category li {
+    font-family: "P22 1722 Pro", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #68447F;}
+
+/* BOTTOM SUMMARY */
+
+.help-summary {
+    width: 100%;
+    text-align: center;
+    margin: 45px auto 25px;
+    padding: 0 35px;
+}
+
+.help-summary p {
+    font-family: "P22 1722 Pro", serif;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #5F7841;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .help-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .donation-lists {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .help-summary {
+        padding: 0 15px;
+    }
+
+}
+
+
+/* =========================
+   FINAL HELP OUT PAGE FIXES
+========================= */
+
+/* DONATION SECTION HEADINGS */
+
+.donation-list h3,
+.donation-category h3 {
+    font-family: "p22-1722-pro", serif !important;
+    font-size: 21px !important;
+    color: var(--olive-green);
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+/* DONATION LIST TEXT */
+
+.donation-list ul,
+.donation-category ul {
+    font-family: "p22-1722-pro", serif !important;
+    font-size: 17px !important;
+    color: var(--deep-purple);
+    line-height: 1.7;
+    padding-left: 22px;
+}
+
+.donation-list li,
+.donation-category li {
+    font-family: "p22-1722-pro", serif !important;
+    font-size: 17px !important;
+    color: var(--deep-purple);
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+
+/* DONATION INTRODUCTION */
+
+.help-introduction h2 {
+    font-family: "p22-1722-pro", serif !important;
+    font-size: 25px;
+    color: var(--deep-purple);
+}
+
+.help-introduction p {
+    font-family: "p22-1722-pro", serif !important;
+    font-size: 18px !important;
+    line-height: 1.7;
+    color: var(--olive-green);
+}
+
+/* BOTTOM SUMMARY PARAGRAPH */
+
+.help-summary,
+.help-bottom {
+    width: 100%;
+    text-align: center;
+    margin: 35px auto 25px;
+    padding: 0 35px;
+}
+
+.help-summary p,
+.help-bottom p {
+    font-family: "p22-1722-pro", serif !important;
+    font-size: 21px !important;
+    line-height: 1.7;
+    color: var(--olive-green);
+    text-align: center;
+    font-style: normal;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* MOBILE ADJUSTMENTS */
+
+@media screen and (max-width: 768px) {
+
+    .donation-list ul,
+    .donation-category ul {
+        font-size: 16px !important;
+    }
+
+    .help-summary,
+    .help-bottom {
+        padding: 0 15px;
+    }
+
+    .help-summary p,
+    .help-bottom p {
+        font-size: 18px !important;
+    }
+}
+
+
+/* Volunteer Form Button */
+.volunteer-button {
+    background-color: #fff4bd;
+    color: #89805d;
+    border: 1px solid #d9b4f5;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-family: "aunt-mildred-mvb", serif;
+    font-style: italic;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto;
+}
+
+.volunteer-button:hover {
+    background-color: #e2c1f5;
+     font-family: "aunt-mildred-mvb", serif;
+
+}
+
+/* Popup Background */
+.volunteer-modal {
+    background-color: #dff7c0;
+    color: #71518c;
+    border: 2px solid #d9b4f5;
+    border-radius: 20px;
+    padding: 40px;
+    width: 90%;
+    max-width: 550px;
+    position: relative;
+}
+
+/* Darkened Background Behind Popup */
+.volunteer-modal::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Popup Heading */
+.volunteer-modal h2 {
+    text-align: center;
+    color: #70448c;
+    font-family: "p22-1722-pro", serif;
+    font-size: 28px;
+}
+
+.volunteer-modal p {
+    text-align: center;
+    color: #78845e;
+    margin-bottom: 25px;
+    font-family: "p22-1722-pro", serif;
+}
+
+/* Form Labels */
+.volunteer-modal label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #71518c;
+    font-family: "p22-1722-pro", serif;
+    font-size: 16px;
+}
+
+/* Form Fields */
+.volunteer-modal input,
+.volunteer-modal textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #d9b4f5;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-family: "p22-1722-pro", serif;
+    color: var(--olive-green);
+}
+
+/* Text Area */
+.volunteer-modal textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* Submit Button */
+.submit-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background-color: #d9b4f5;
+    color: #71518c;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #c99ce9;
+}
+
+/* Close Button */
+.close-button {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #71518c;
+    cursor: pointer;
+}
+
+
+/* VOLUNTEER POPUP SUBMIT BUTTON */
+
+#volunteerModal form button.submit-button {
+    background-color: var(--lavender) !important;
+    color: var(--deep-purple) !important;
+    Font-family: "aunt-mildred-mvb", serif !important;
+    font-size: 18px !important;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* VOLUNTEER POPUP SUBMIT BUTTON HOVER */
+
+#volunteerModal form button.submit-button:hover {
+    background-color: var(--deep-purple) !important;
+    color: var(--pale-yellow) !important;
+    cursor: pointer;
+}
+
+
+/* =========================
+   MATCH HELP OUT & PROGRAMS BUTTONS
+========================= */
+
+.volunteer-button,
+.program-button,
+.help-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 300px;
+    max-width: 100%;
+    min-height: 52px;
+    box-sizing: border-box;
+
+    background-color: var(--pale-yellow);
+    color: var(--muted-olive);
+
+    border: 1px solid var(--lavender);
+    border-radius: 30px;
+
+    padding: 12px 20px;
+
+    font-family: "aunt-mildred-mvb", serif;
+    font-size: 16px;
+    font-style: italic;
+
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    margin: 15px auto;
+}
+
+/* MATCHING HOVER EFFECT */
+
+.volunteer-button:hover,
+.program-button:hover,
+.help-button:hover {
+    background-color: var(--lavender);
+    color: var(--pale-yellow);
+}
